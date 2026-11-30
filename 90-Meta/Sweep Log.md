@@ -141,6 +141,9 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-11-26 | Liao & Agarwal — [Modelling and Calibration of Climate-Related Credit Risk Under the Emissions Trading System](https://arxiv.org/abs/2611.34771) | — |
 | 2026-11-26 | Lessard et al. — [Distance from the Truth: Why Fragmented Merchant Underwriting Misses Risk, and What Source-Attributable Evidence Changes](https://arxiv.org/abs/2611.34696) | — |
 | 2026-11-26 | Cerqueti et al. — [Rank-size analysis of optimal portfolio weights with a reverse-engineering application](https://arxiv.org/abs/2611.34171) | — |
+| 2026-11-30 | Meister — [Generalised Market Impact for Equities and Derivatives](https://arxiv.org/abs/2611.37685) | — |
+| 2026-11-30 | Bencsik et al. — [LLM Agent Performance on Obfuscated Financial Data](https://arxiv.org/abs/2611.37177) | — |
+| 2026-11-30 | Giri & Zheng — [Expected Shortfall under the Asymmetric Laplace Working Likelihood in Bayesian Quantile Regression](https://arxiv.org/abs/2611.36770) | — |
 
 ## Runs
 
@@ -164,3 +167,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-11-27 | 2026-11-24 → 2026-11-27 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-11-28 | 2026-11-25 → 2026-11-28 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-11-29 | 2026-11-26 → 2026-11-29 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-11-30 | 2026-11-27 → 2026-11-30 | 3 (h/m/l: 1/0/2) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
