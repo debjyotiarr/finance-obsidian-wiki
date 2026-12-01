@@ -144,6 +144,25 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-11-30 | Meister — [Generalised Market Impact for Equities and Derivatives](https://arxiv.org/abs/2611.37685) | — |
 | 2026-11-30 | Bencsik et al. — [LLM Agent Performance on Obfuscated Financial Data](https://arxiv.org/abs/2611.37177) | — |
 | 2026-11-30 | Giri & Zheng — [Expected Shortfall under the Asymmetric Laplace Working Likelihood in Bayesian Quantile Regression](https://arxiv.org/abs/2611.36770) | — |
+| 2026-12-01 | Dubach — [Earnings Price Discovery Outside Regular Hours: Evidence from S&P 1500 Releases, 2016-2026](https://arxiv.org/abs/2611.39750) | — |
+| 2026-12-01 | Onofri et al. — [High-Frequency Financial Data for Public Randomness](https://arxiv.org/abs/2611.38999) | — |
+| 2026-12-01 | Chaouch & Bouchentouf — [Conditional Extreme Market Risk Forecasting from Intraday Return Curves](https://arxiv.org/abs/2611.38974) | — |
+| 2026-12-01 | Khalil & Leung — [Model Order Selection for Overparameterized Hidden Markov Models](https://arxiv.org/abs/2611.38469) | — |
+| 2026-12-01 | Ataei et al. — [Two Faces of Financial Chaos](https://arxiv.org/abs/2611.41833) | — |
+| 2026-12-01 | Li et al. — [A Portfolio Underwriting AMM for Tail Liquidity in Rare-Event Prediction Markets](https://arxiv.org/abs/2611.41626) | — |
+| 2026-12-01 | Li & Xu — [The Pairing Bias: Pricing and Liquidity Distortions in Graph-Structured Markets](https://arxiv.org/abs/2611.41622) | — |
+| 2026-12-01 | Barski et al. — [An Explicit Distributional Representation for the SABR Model via Explosive Diffusions](https://arxiv.org/abs/2611.40813) | — |
+| 2026-12-01 | Mandal — [Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels](https://arxiv.org/abs/2611.40394) | — |
+| 2026-12-01 | Renani & Sevcovic — [Adaptive Time Stepping and Dynamic Penalty for American Put Options under the Bates Model](https://arxiv.org/abs/2611.39031) | — |
+| 2026-12-01 | Misirpashayev — [Constructive Model-Free Lower Bound for Bermudan Options](https://arxiv.org/abs/2611.38922) | — |
+| 2026-12-01 | Zhang — [Unanimously Bullish: Correlated Bias Among Independent LLM Trading Signals, and Why Per-Call and Portfolio Scoring Disagree](https://arxiv.org/abs/2611.38503) | — |
+| 2026-12-01 | Lin et al. — [Optimal transport and risk measurement for order statistics](https://arxiv.org/abs/2611.39372) | — |
+| 2026-12-01 | He & Rachev — [When Does Learning Improve Correlation Mixtures for Value-at-Risk and Expected Shortfall?](https://arxiv.org/abs/2611.39301) | — |
+| 2026-12-01 | Chan & Lee — [QuantCortex: Auditing Financial ML Backtests with Evaluation Contracts and Executable Checks](https://arxiv.org/abs/2611.39297) | — |
+| 2026-12-01 | Han & Qu — [FinRegimeBench: Evaluation Protocols Change Conclusions in Self-Supervised Market Regime Identification](https://arxiv.org/abs/2611.39172) | — |
+| 2026-12-01 | Foley et al. — [NoLBERT Calls It: What Managers Will Say, and When the Market Knows It](https://arxiv.org/abs/2611.41813) | — |
+| 2026-12-01 | Lim & Zhang — [Random Basket Quotes: Minimax Distributional Recovery and Price Estimation](https://arxiv.org/abs/2611.41688) | — |
+| 2026-12-01 | Li & Xu — [When the Peg Breaks: Modeling and Measuring Stablecoin Depeg Losses across DeFi](https://arxiv.org/abs/2611.41377) | — |
 
 ## Runs
 
@@ -168,3 +187,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-11-28 | 2026-11-25 → 2026-11-28 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-11-29 | 2026-11-26 → 2026-11-29 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-11-30 | 2026-11-27 → 2026-11-30 | 3 (h/m/l: 1/0/2) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-01 | 2026-11-28 → 2026-12-01 | 19 (h/m/l: 1/8/10) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
