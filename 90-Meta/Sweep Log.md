@@ -163,6 +163,18 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-01 | Foley et al. — [NoLBERT Calls It: What Managers Will Say, and When the Market Knows It](https://arxiv.org/abs/2611.41813) | — |
 | 2026-12-01 | Lim & Zhang — [Random Basket Quotes: Minimax Distributional Recovery and Price Estimation](https://arxiv.org/abs/2611.41688) | — |
 | 2026-12-01 | Li & Xu — [When the Peg Breaks: Modeling and Measuring Stablecoin Depeg Losses across DeFi](https://arxiv.org/abs/2611.41377) | — |
+| 2026-12-03 | Deep & Rachev — [The critical transaction cost in market impact games: a proof for convex decay kernels, and counterexamples](https://arxiv.org/abs/2612.01403) | — |
+| 2026-12-03 | Nechepurenko — [Settlement Observability under CFTC Section 16.03: Part I: What the Disclosure Record Can Identify](https://arxiv.org/abs/2612.01108) | — |
+| 2026-12-03 | Liu — [Volatility of volatility and leverage under infinite-variation jumps: a square-root law](https://arxiv.org/abs/2612.00542) | — |
+| 2026-12-03 | Zhang — [Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test](https://arxiv.org/abs/2612.02319) | — |
+| 2026-12-03 | Zhang — [Testing the Premises Behind Popular Technical-Analysis Scripts under Pre-Registration](https://arxiv.org/abs/2612.02302) | — |
+| 2026-12-03 | Zhang — [Exact finite superhedging on conditional return supports under trading constraints](https://arxiv.org/abs/2612.01659) | — |
+| 2026-12-03 | Nakajima — [A Note on Geometric Spot Response and Smile Transport](https://arxiv.org/abs/2612.01555) | — |
+| 2026-12-03 | Becherer et al. — [Super- and Quadratic-Hedging Mean-Field Games as Risk Aversion Limits of Portfolio Games](https://arxiv.org/abs/2612.00558) | — |
+| 2026-12-03 | Hamad et al. — [Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning?](https://arxiv.org/abs/2612.02021) | — |
+| 2026-12-03 | Scheuch & Voigt — [The construction premium](https://arxiv.org/abs/2612.01559) | — |
+| 2026-12-03 | Huber — [Pathwise Non-Uniqueness of the Rough CIR and the Rough Heston Model](https://arxiv.org/abs/2612.01310) | — |
+| 2026-12-03 | Li et al. — [Uniform Estimation of Portfolio Fourth Moments in a Basis of Sign Symmetry](https://arxiv.org/abs/2612.01061) | — |
 
 ## Runs
 
@@ -188,3 +200,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-11-29 | 2026-11-26 → 2026-11-29 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-11-30 | 2026-11-27 → 2026-11-30 | 3 (h/m/l: 1/0/2) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-01 | 2026-11-28 → 2026-12-01 | 19 (h/m/l: 1/8/10) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-03 | 2026-11-30 → 2026-12-03 | 12 (h/m/l: 2/5/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
