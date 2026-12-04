@@ -175,6 +175,14 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-03 | Scheuch & Voigt — [The construction premium](https://arxiv.org/abs/2612.01559) | — |
 | 2026-12-03 | Huber — [Pathwise Non-Uniqueness of the Rough CIR and the Rough Heston Model](https://arxiv.org/abs/2612.01310) | — |
 | 2026-12-03 | Li et al. — [Uniform Estimation of Portfolio Fourth Moments in a Basis of Sign Symmetry](https://arxiv.org/abs/2612.01061) | — |
+| 2026-12-04 | Che et al. — [Observable-Augmented Martingale Optimal Transport for Robust Pricing and Hedging of Multi-Asset Exotics](https://arxiv.org/abs/2612.02887) | — |
+| 2026-12-04 | Valeyre — [Diffusion of the correlation matrix of stock returns: empirical patterns and a model driven by the volatility of risk factors](https://arxiv.org/abs/2612.04096) | — |
+| 2026-12-04 | Gupta — [Contract Rolls Change the Persistence Benchmark for Commodity Futures Forecasts](https://arxiv.org/abs/2612.04031) | — |
+| 2026-12-04 | Dhan & Natarajan — [VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting](https://arxiv.org/abs/2612.03947) | — |
+| 2026-12-04 | Yadav & Petrat — [Geometry-Adapted Spectral Pricing of Two-Asset Knockout Options](https://arxiv.org/abs/2612.03885) | — |
+| 2026-12-04 | Wołyniak & Ślepaczuk — [From Forecast Error to Trading Outcomes: A Chronological Decision-Layer Evaluation of Frozen Models in Hourly Bitcoin](https://arxiv.org/abs/2612.03609) | — |
+| 2026-12-04 | Chen et al. — [Modeling and Forecasting Financial Tail Risk with Scale-Mixture Skew-t Innovations](https://arxiv.org/abs/2612.02999) | — |
+| 2026-12-04 | Dhana et al. — [Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting](https://arxiv.org/abs/2612.05357) | — |
 
 ## Runs
 
@@ -201,3 +209,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-11-30 | 2026-11-27 → 2026-11-30 | 3 (h/m/l: 1/0/2) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-01 | 2026-11-28 → 2026-12-01 | 19 (h/m/l: 1/8/10) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-03 | 2026-11-30 → 2026-12-03 | 12 (h/m/l: 2/5/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-04 | 2026-12-01 → 2026-12-04 | 8 (h/m/l: 0/0/8) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
