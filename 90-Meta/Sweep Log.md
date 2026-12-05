@@ -183,6 +183,9 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-04 | Wołyniak & Ślepaczuk — [From Forecast Error to Trading Outcomes: A Chronological Decision-Layer Evaluation of Frozen Models in Hourly Bitcoin](https://arxiv.org/abs/2612.03609) | — |
 | 2026-12-04 | Chen et al. — [Modeling and Forecasting Financial Tail Risk with Scale-Mixture Skew-t Innovations](https://arxiv.org/abs/2612.02999) | — |
 | 2026-12-04 | Dhana et al. — [Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting](https://arxiv.org/abs/2612.05357) | — |
+| 2026-12-05 | Yang — [The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets](https://arxiv.org/abs/2612.05866) | — |
+| 2026-12-05 | Backhoff et al. — [On propagation of (strong-)convexity by real martingale diffusions](https://arxiv.org/abs/2612.05905) | — |
+| 2026-12-05 | Liu — [Do Large Language Models Chase Trends? Evidence from Look-Ahead-Free Daily Forecasts of the Nasdaq-100](https://arxiv.org/abs/2612.04972) | — |
 
 ## Runs
 
@@ -210,3 +213,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-01 | 2026-11-28 → 2026-12-01 | 19 (h/m/l: 1/8/10) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-03 | 2026-11-30 → 2026-12-03 | 12 (h/m/l: 2/5/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-04 | 2026-12-01 → 2026-12-04 | 8 (h/m/l: 0/0/8) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-05 | 2026-12-02 → 2026-12-05 | 3 (h/m/l: 0/1/2) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
