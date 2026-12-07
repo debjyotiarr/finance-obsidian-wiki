@@ -186,6 +186,11 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-05 | Yang — [The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets](https://arxiv.org/abs/2612.05866) | — |
 | 2026-12-05 | Backhoff et al. — [On propagation of (strong-)convexity by real martingale diffusions](https://arxiv.org/abs/2612.05905) | — |
 | 2026-12-05 | Liu — [Do Large Language Models Chase Trends? Evidence from Look-Ahead-Free Daily Forecasts of the Nasdaq-100](https://arxiv.org/abs/2612.04972) | — |
+| 2026-12-07 | Chen et al. — [BATTLE: Belief-Augmented Two-Timescale Learning Algorithm for General-Sum Stochastic Games and its Application in Algorithmic Collusion](https://arxiv.org/abs/2612.07868) | — |
+| 2026-12-07 | Lucic — [(Convex) order restored: Gatheral conjecture in uncorrelated models](https://arxiv.org/abs/2612.07824) | — |
+| 2026-12-07 | Fairbanks — [Perpetual Preferred Equity Against Bitcoin: A Closed-Form Structural Credit Model](https://arxiv.org/abs/2612.07739) | — |
+| 2026-12-07 | Backer et al. — [Beyond classical diffusion: Do quantum walks improve the characterization of option prices?](https://arxiv.org/abs/2612.07502) | — |
+| 2026-12-07 | Itkin — [Nonlinear range accruals under time-dependent local volatility](https://arxiv.org/abs/2612.06837) | — |
 
 ## Runs
 
@@ -215,3 +220,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-04 | 2026-12-01 → 2026-12-04 | 8 (h/m/l: 0/0/8) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-05 | 2026-12-02 → 2026-12-05 | 3 (h/m/l: 0/1/2) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-06 | 2026-12-03 → 2026-12-06 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-07 | 2026-12-04 → 2026-12-07 | 5 (h/m/l: 0/2/3) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
