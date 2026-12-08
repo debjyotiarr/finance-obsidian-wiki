@@ -191,6 +191,18 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-07 | Fairbanks — [Perpetual Preferred Equity Against Bitcoin: A Closed-Form Structural Credit Model](https://arxiv.org/abs/2612.07739) | — |
 | 2026-12-07 | Backer et al. — [Beyond classical diffusion: Do quantum walks improve the characterization of option prices?](https://arxiv.org/abs/2612.07502) | — |
 | 2026-12-07 | Itkin — [Nonlinear range accruals under time-dependent local volatility](https://arxiv.org/abs/2612.06837) | — |
+| 2026-12-08 | Tiwari — [One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly](https://arxiv.org/abs/2612.09851) | — |
+| 2026-12-08 | Deschatre et al. — [Common shock multivariate Hawkes processes and multiscale statistical calibration](https://arxiv.org/abs/2612.11615) | — |
+| 2026-12-08 | Gonchar et al. — [Context Trading in the G20 Context](https://arxiv.org/abs/2612.08823) | — |
+| 2026-12-08 | Nunes & Teigão — [Option Pricing and Market Calibration of Merton-Garman Stochastic Volatility via Feynman Path Integrals and Neural Surrogates](https://arxiv.org/abs/2612.09638) | — |
+| 2026-12-08 | Qureshi & Blanchet — [Forecasting Index Rebalancing with Private Inventories](https://arxiv.org/abs/2612.11507) | — |
+| 2026-12-08 | Dhiman & Thakur — [Cost-aware inventory control in RFQ markets](https://arxiv.org/abs/2612.10372) | — |
+| 2026-12-08 | Nechepurenko — [Bounds on Trading Exposure in Event Contracts: Position Limits, Accountability Levels, and Incentives to Influence Outcomes](https://arxiv.org/abs/2612.10349) | — |
+| 2026-12-08 | Renani & Sevcovic — [A High-Order Compact ADI--IMEX Penalty Method for American Put Option Pricing under the Bates Stochastic Volatility Jump-Diffusion Model](https://arxiv.org/abs/2612.10106) | — |
+| 2026-12-08 | Itkin — [Spectral pricing of Parisian options under piecewise-constant local volatility](https://arxiv.org/abs/2612.09863) | — |
+| 2026-12-08 | Juszczuk et al. — [Environmental, Social, and Governance-aware portfolio investing in the presence of the risk-free asset and cardinality constraint](https://arxiv.org/abs/2612.09652) | — |
+| 2026-12-08 | Hu et al. — [Structural Attention and Sentiment](https://arxiv.org/abs/2612.09376) | — |
+| 2026-12-08 | Bai et al. — [Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX](https://arxiv.org/abs/2612.10760) | — |
 
 ## Runs
 
@@ -221,3 +233,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-05 | 2026-12-02 → 2026-12-05 | 3 (h/m/l: 0/1/2) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-06 | 2026-12-03 → 2026-12-06 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-07 | 2026-12-04 → 2026-12-07 | 5 (h/m/l: 0/2/3) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-08 | 2026-12-05 → 2026-12-08 | 12 (h/m/l: 2/5/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
