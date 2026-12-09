@@ -203,6 +203,11 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-08 | Juszczuk et al. — [Environmental, Social, and Governance-aware portfolio investing in the presence of the risk-free asset and cardinality constraint](https://arxiv.org/abs/2612.09652) | — |
 | 2026-12-08 | Hu et al. — [Structural Attention and Sentiment](https://arxiv.org/abs/2612.09376) | — |
 | 2026-12-08 | Bai et al. — [Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX](https://arxiv.org/abs/2612.10760) | — |
+| 2026-12-09 | Cheung et al. — [Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework](https://arxiv.org/abs/2612.12087) | — |
+| 2026-12-09 | Lorig — [Optimal Minting and Redemption of the Ethena Yield-Bearing Stablecoin](https://arxiv.org/abs/2612.11941) | — |
+| 2026-12-09 | Scholl & Paulusch — [The Fundamental Matrix: Diversification, the Square-Root Formula, and Manifolds of Constant Risk](https://arxiv.org/abs/2612.13479) | — |
+| 2026-12-09 | Ozimek — [Performance as a Path: Function-on-Scalar and Scalar-on-Function Regression for Comparing Trading-Strategy Backtest Paths](https://arxiv.org/abs/2612.13072) | — |
+| 2026-12-09 | Wang et al. — [Learning tilt intensity and direction in end-to-end portfolio optimization with dual-space governance](https://arxiv.org/abs/2612.12578) | — |
 
 ## Runs
 
@@ -234,3 +239,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-06 | 2026-12-03 → 2026-12-06 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-07 | 2026-12-04 → 2026-12-07 | 5 (h/m/l: 0/2/3) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-08 | 2026-12-05 → 2026-12-08 | 12 (h/m/l: 2/5/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-09 | 2026-12-06 → 2026-12-09 | 5 (h/m/l: 1/1/3) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
