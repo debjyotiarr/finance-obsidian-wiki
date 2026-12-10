@@ -208,6 +208,10 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-09 | Scholl & Paulusch — [The Fundamental Matrix: Diversification, the Square-Root Formula, and Manifolds of Constant Risk](https://arxiv.org/abs/2612.13479) | — |
 | 2026-12-09 | Ozimek — [Performance as a Path: Function-on-Scalar and Scalar-on-Function Regression for Comparing Trading-Strategy Backtest Paths](https://arxiv.org/abs/2612.13072) | — |
 | 2026-12-09 | Wang et al. — [Learning tilt intensity and direction in end-to-end portfolio optimization with dual-space governance](https://arxiv.org/abs/2612.12578) | — |
+| 2026-12-10 | Luchetti & Cerqueti — [Semantic Dispersion in Earnings Conference Calls and Stock Market Reactions](https://arxiv.org/abs/2612.14020) | — |
+| 2026-12-10 | Lange & Ralph — [Poisson optimal stopping and its high-intensity limit](https://arxiv.org/abs/2612.14872) | — |
+| 2026-12-10 | Gupta — [When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions](https://arxiv.org/abs/2612.14486) | — |
+| 2026-12-10 | Xiang et al. — [Understanding Stablecoin Depegging through Role-Aware Fund Flow Analysis](https://arxiv.org/abs/2612.14298) | — |
 
 ## Runs
 
@@ -240,3 +244,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-07 | 2026-12-04 → 2026-12-07 | 5 (h/m/l: 0/2/3) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-08 | 2026-12-05 → 2026-12-08 | 12 (h/m/l: 2/5/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-09 | 2026-12-06 → 2026-12-09 | 5 (h/m/l: 1/1/3) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-10 | 2026-12-07 → 2026-12-10 | 4 (h/m/l: 0/0/4) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
