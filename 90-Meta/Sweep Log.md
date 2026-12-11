@@ -212,6 +212,11 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-10 | Lange & Ralph — [Poisson optimal stopping and its high-intensity limit](https://arxiv.org/abs/2612.14872) | — |
 | 2026-12-10 | Gupta — [When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions](https://arxiv.org/abs/2612.14486) | — |
 | 2026-12-10 | Xiang et al. — [Understanding Stablecoin Depegging through Role-Aware Fund Flow Analysis](https://arxiv.org/abs/2612.14298) | — |
+| 2026-12-11 | Mafrur et al. — [Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains](https://arxiv.org/abs/2612.15892) | — |
+| 2026-12-11 | Mijatović et al. — [Optimal time to sell a stock in the presence of gap, default and volatility risks](https://arxiv.org/abs/2612.16306) | — |
+| 2026-12-11 | Kim & Wong — [Robust Stochastic Optimization in Diffusion Markets](https://arxiv.org/abs/2612.16151) | — |
+| 2026-12-11 | Zhao et al. — [Asymmetric Information-Based Stock Trading Statistical Modeling and Data Analysis: An Information Transmission Approach](https://arxiv.org/abs/2612.16128) | — |
+| 2026-12-11 | Gao & Wang — [Exact Simulation of the SABR Model: The General Case](https://arxiv.org/abs/2612.15979) | — |
 
 ## Runs
 
@@ -245,3 +250,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-08 | 2026-12-05 → 2026-12-08 | 12 (h/m/l: 2/5/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-09 | 2026-12-06 → 2026-12-09 | 5 (h/m/l: 1/1/3) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-10 | 2026-12-07 → 2026-12-10 | 4 (h/m/l: 0/0/4) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-11 | 2026-12-08 → 2026-12-11 | 5 (h/m/l: 0/0/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
