@@ -217,6 +217,12 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-11 | Kim & Wong — [Robust Stochastic Optimization in Diffusion Markets](https://arxiv.org/abs/2612.16151) | — |
 | 2026-12-11 | Zhao et al. — [Asymmetric Information-Based Stock Trading Statistical Modeling and Data Analysis: An Information Transmission Approach](https://arxiv.org/abs/2612.16128) | — |
 | 2026-12-11 | Gao & Wang — [Exact Simulation of the SABR Model: The General Case](https://arxiv.org/abs/2612.15979) | — |
+| 2026-12-14 | Cartea et al. — [Market Making and Informed Trading: Leakage of Information and Adverse Selection](https://arxiv.org/abs/2612.18365) | — |
+| 2026-12-14 | Balter — [A Base-Anchored Representation of Fitted Loss Models](https://arxiv.org/abs/2612.18974) | — |
+| 2026-12-14 | Suwanphibun et al. — [What Can Machine Learning Learn About Bitcoin's Next-Day Direction?](https://arxiv.org/abs/2612.18797) | — |
+| 2026-12-14 | Djehiche & Löfdahl — [Feynman-Kac forward-backward interference for quantum option pricing](https://arxiv.org/abs/2612.18482) | — |
+| 2026-12-14 | Deng et al. — [Back-running in the continuous-time Kyle-Back model: equilibrium breakdown and recovery](https://arxiv.org/abs/2612.18024) | — |
+| 2026-12-14 | Chen et al. — [Expected Returns and Large Language Models](https://arxiv.org/abs/2612.17923) | — |
 
 ## Runs
 
@@ -253,3 +259,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-11 | 2026-12-08 → 2026-12-11 | 5 (h/m/l: 0/0/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-12 | 2026-12-09 → 2026-12-12 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-13 | 2026-12-10 → 2026-12-13 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-14 | 2026-12-11 → 2026-12-14 | 6 (h/m/l: 1/0/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
