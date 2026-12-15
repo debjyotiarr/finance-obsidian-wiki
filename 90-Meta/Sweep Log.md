@@ -223,6 +223,19 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-14 | Djehiche & Löfdahl — [Feynman-Kac forward-backward interference for quantum option pricing](https://arxiv.org/abs/2612.18482) | — |
 | 2026-12-14 | Deng et al. — [Back-running in the continuous-time Kyle-Back model: equilibrium breakdown and recovery](https://arxiv.org/abs/2612.18024) | — |
 | 2026-12-14 | Chen et al. — [Expected Returns and Large Language Models](https://arxiv.org/abs/2612.17923) | — |
+| 2026-12-15 | Sun et al. — [Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation](https://arxiv.org/abs/2612.19711) | — |
+| 2026-12-15 | Zhang et al. — [Probabilistic mid-price forecasting with relative order book representations](https://arxiv.org/abs/2612.21695) | — |
+| 2026-12-15 | Rolloos — [An Analytical Smile-Based Approximation to Volatility Swaps under Local Volatility](https://arxiv.org/abs/2612.21867) | — |
+| 2026-12-15 | Yeo et al. — [Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days](https://arxiv.org/abs/2612.21344) | — |
+| 2026-12-15 | Jeon et al. — [Optimal consumption and trading with CRRA utility and proportional costs on two stocks](https://arxiv.org/abs/2612.21309) | — |
+| 2026-12-15 | Xu et al. — [Factor-splitting tensor trains for high-accuracy pricing of worst-of autocallables](https://arxiv.org/abs/2612.20293) | — |
+| 2026-12-15 | Galkin — [The CDS-Bond Basis in Mature Markets and Implications for Russia](https://arxiv.org/abs/2612.20291) | — |
+| 2026-12-15 | Galkin — [Hyperbolic Geometry of Correlation](https://arxiv.org/abs/2612.20289) | — |
+| 2026-12-15 | Marinelli — [On some approximations of measures and of option prices](https://arxiv.org/abs/2612.20166) | — |
+| 2026-12-15 | Neuman — [Quantum Estimation of Feynman-Kac Functionals](https://arxiv.org/abs/2612.20143) | — |
+| 2026-12-15 | Supriadi — [Multi-Period Portfolio Optimization via Spatio-Temporal Graph Attention Networks for Tactical Wealth Accumulation](https://arxiv.org/abs/2612.19974) | — |
+| 2026-12-15 | Itkin & Muravey — [Spectral pricing of Asian options under tiled local volatility](https://arxiv.org/abs/2612.19691) | — |
+| 2026-12-15 | Fan et al. — [Epstein--Zin utility maximization over a finite horizon in unbounded financial markets](https://arxiv.org/abs/2612.19662) | — |
 
 ## Runs
 
@@ -260,3 +273,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-12 | 2026-12-09 → 2026-12-12 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-13 | 2026-12-10 → 2026-12-13 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-14 | 2026-12-11 → 2026-12-14 | 6 (h/m/l: 1/0/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-15 | 2026-12-12 → 2026-12-15 | 13 (h/m/l: 2/3/8) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |

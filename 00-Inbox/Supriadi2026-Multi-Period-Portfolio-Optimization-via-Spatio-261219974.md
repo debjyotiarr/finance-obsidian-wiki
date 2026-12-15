@@ -1,0 +1,24 @@
+---
+type: literature
+status: inbox
+title: "Multi-Period Portfolio Optimization via Spatio-Temporal Graph Attention Networks for Tactical Wealth Accumulation"
+authors: [" Supriadi"]
+year: 2026
+venue: "arXiv q-fin.PM (2612.19974)"
+url: https://arxiv.org/abs/2612.19974
+pdf_url: https://arxiv.org/pdf/2612.19974
+pdf: 00-Inbox/papers/Supriadi2026-Multi-Period-Portfolio-Optimization-via-Spatio-261219974.pdf
+swept: 2026-12-15
+posted: 2026-12-12
+origin: daily sweep script
+relevance: low
+tags: []
+---
+
+# Multi-Period Portfolio Optimization via Spatio-Temporal Graph Attention Networks for Tactical Wealth Accumulation
+
+## Abstract (verbatim from arXiv)
+Conventional graph-enhanced and hierarchical portfolio optimizers operate primarily in a myopic, single-period, self-financing setting that ignores ongoing investor cash inflows, remaining horizons, and trajectory-level wealth targets. Consequently, strategies tuned solely for next-period variance or Sharpe ratios often face compounding drag in bull markets or sequence-of-returns vulnerability near terminal dates. Intersecting computer science with complex economic ecosystems, we propose Multi-Period Spatio-Temporal Graph Attention Networks with Nested Clustered Optimization (Multi-Period ST-GAT-NCO) for tactical wealth accumulation across traditional banking-linked liquidity/credit channels, global capital markets, and decentralized cryptocurrency networks. To guarantee non-anticipative temporal integrity, we build a local Medallion Financial Data Lakehouse (Apache Parquet Bronze, Silver, Gold) spanning 13 global assets and macro benchmarks (2018-2025). Each month, a causal ST-GAT encoder learns spatial asset embeddings, expected returns, and modulated downside semi-covariances from point-in-time Gold tensors, feeding a two-stage NCO allocator conditioned on wealth funding ratio, horizon glidepath, VIX stress gates, asymmetric shortfall penalties, and a post-inflow routing anchor. Across a 72-month walk-forward test (2020-2025, \$10,000 initial plus \$500/month, 10 bps fee), the framework achieves \$73,001.68 terminal wealth (12.55% IRR, 0.83 Sharpe; five-seed mean \$73,509.25 $\pm$ \$1,161.27), outperforming Equal-Weight (\$68,999.17), 60/40 (\$65,737.81), and myopic ST-GAT-NCO (\$65,974.35, 9.79% IRR) while cutting max drawdown (-22.40% to -18.70%) and Ulcer pain (35.9%) and more than doubling 36-month rolling goal attainment (43.2% vs. 18.9%).
+
+## Why staged
+Auto-staged by the daily sweep (keyword filter, unreviewed). Possible related notes: no obvious match.
