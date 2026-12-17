@@ -241,6 +241,13 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-16 | Ma & Chen — [Can a Fund Deliver a Forecast?](https://arxiv.org/abs/2612.23261) | — |
 | 2026-12-16 | Molent — [Real options with endogenous technical expiry: a hybrid numerical approach to LPG conversion](https://arxiv.org/abs/2612.24839) | — |
 | 2026-12-16 | Chouhan & D — [Inefficiency and Redistribution in a Partial-Information Relative-Performance Portfolio Game](https://arxiv.org/abs/2612.24148) | — |
+| 2026-12-17 | Kim et al. — [Oligopolistic Kyle Models: Discrete-Time Limits and Continuous-Time Admissibility](https://arxiv.org/abs/2612.25661) | — |
+| 2026-12-17 | Coz et al. — [Field theory and intrinsic metric of the implied volatility surface](https://arxiv.org/abs/2612.25552) | — |
+| 2026-12-17 | Pandey — [TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans](https://arxiv.org/abs/2612.26164) | — |
+| 2026-12-17 | Jeannerod et al. — [On the Geometry of Signal-Driven Allocations: Between Mean-Variance and Isotropy](https://arxiv.org/abs/2612.26674) | — |
+| 2026-12-17 | Zhang — [Robust hedging of variance-budget claims with fixed-date variance options](https://arxiv.org/abs/2612.26659) | — |
+| 2026-12-17 | Karbach — [Sharp upper bounds for Bermudan puts from European option smiles](https://arxiv.org/abs/2612.26498) | — |
+| 2026-12-17 | García-Azpeitia — [Equilibrium Prices in Heterogeneous Financial Markets: A Free Energy Approach](https://arxiv.org/abs/2612.26053) | — |
 
 ## Runs
 
@@ -280,3 +287,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-14 | 2026-12-11 → 2026-12-14 | 6 (h/m/l: 1/0/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-15 | 2026-12-12 → 2026-12-15 | 13 (h/m/l: 2/3/8) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-16 | 2026-12-13 → 2026-12-16 | 5 (h/m/l: 0/0/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-17 | 2026-12-14 → 2026-12-17 | 7 (h/m/l: 1/2/4) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
