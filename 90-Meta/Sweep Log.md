@@ -248,6 +248,11 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-17 | Zhang — [Robust hedging of variance-budget claims with fixed-date variance options](https://arxiv.org/abs/2612.26659) | — |
 | 2026-12-17 | Karbach — [Sharp upper bounds for Bermudan puts from European option smiles](https://arxiv.org/abs/2612.26498) | — |
 | 2026-12-17 | García-Azpeitia — [Equilibrium Prices in Heterogeneous Financial Markets: A Free Energy Approach](https://arxiv.org/abs/2612.26053) | — |
+| 2026-12-18 | Chartier & Ehrhardt — [AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing](https://arxiv.org/abs/2612.29093) | — |
+| 2026-12-18 | Fan & Xu — [Optimal Insurance Design with an Intractable Claim under Dependence Ambiguity](https://arxiv.org/abs/2612.28862) | — |
+| 2026-12-18 | Oda & Izumi — [Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests](https://arxiv.org/abs/2612.28838) | — |
+| 2026-12-18 | Chernonog & Goldberg — [Conic Reformulations and Lagrangian Decomposition for the Multiproduct Newsvendor Problem with a Fixed-Cost Budget Constraint](https://arxiv.org/abs/2612.28446) | — |
+| 2026-12-18 | Cheng et al. — [Calibrating Local Rough Volatility Models: A Lifted Optimal-Transport Formulation Solved by Neural Operators](https://arxiv.org/abs/2612.28139) | — |
 
 ## Runs
 
@@ -288,3 +293,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-15 | 2026-12-12 → 2026-12-15 | 13 (h/m/l: 2/3/8) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-16 | 2026-12-13 → 2026-12-16 | 5 (h/m/l: 0/0/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-17 | 2026-12-14 → 2026-12-17 | 7 (h/m/l: 1/2/4) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-18 | 2026-12-15 → 2026-12-18 | 5 (h/m/l: 0/0/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
