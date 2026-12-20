@@ -295,3 +295,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-17 | 2026-12-14 → 2026-12-17 | 7 (h/m/l: 1/2/4) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-18 | 2026-12-15 → 2026-12-18 | 5 (h/m/l: 0/0/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-19 | 2026-12-16 → 2026-12-19 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-20 | 2026-12-17 → 2026-12-20 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
