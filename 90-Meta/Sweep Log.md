@@ -253,6 +253,10 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-18 | Oda & Izumi — [Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests](https://arxiv.org/abs/2612.28838) | — |
 | 2026-12-18 | Chernonog & Goldberg — [Conic Reformulations and Lagrangian Decomposition for the Multiproduct Newsvendor Problem with a Fixed-Cost Budget Constraint](https://arxiv.org/abs/2612.28446) | — |
 | 2026-12-18 | Cheng et al. — [Calibrating Local Rough Volatility Models: A Lifted Optimal-Transport Formulation Solved by Neural Operators](https://arxiv.org/abs/2612.28139) | — |
+| 2026-12-21 | Muralidharan — [Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book](https://arxiv.org/abs/2612.31148) | — |
+| 2026-12-21 | Armilio et al. — [A Kyle-Back mean-field model with a large population of insiders](https://arxiv.org/abs/2612.30973) | — |
+| 2026-12-21 | Zhong et al. — [FNUG: Factor-Neutral Update Gating for Anchored Option Hedging](https://arxiv.org/abs/2612.30542) | — |
+| 2026-12-21 | Zhong — [When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation](https://arxiv.org/abs/2612.30107) | — |
 
 ## Runs
 
@@ -296,3 +300,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-18 | 2026-12-15 → 2026-12-18 | 5 (h/m/l: 0/0/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-19 | 2026-12-16 → 2026-12-19 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-20 | 2026-12-17 → 2026-12-20 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-21 | 2026-12-18 → 2026-12-21 | 4 (h/m/l: 1/2/1) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
