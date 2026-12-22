@@ -257,6 +257,18 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-21 | Armilio et al. — [A Kyle-Back mean-field model with a large population of insiders](https://arxiv.org/abs/2612.30973) | — |
 | 2026-12-21 | Zhong et al. — [FNUG: Factor-Neutral Update Gating for Anchored Option Hedging](https://arxiv.org/abs/2612.30542) | — |
 | 2026-12-21 | Zhong — [When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation](https://arxiv.org/abs/2612.30107) | — |
+| 2026-12-22 | Husain & Jaimungal — [Learning to Filter and Control: A Deep FBSDE Approach to Partial Information](https://arxiv.org/abs/2612.32551) | — |
+| 2026-12-22 | Floc'h — [Arbitrage-free Bachelier SSVI surfaces and their connection to Normal SABR](https://arxiv.org/abs/2612.34912) | — |
+| 2026-12-22 | Li & Zhang — [What Maker Rebates Buy: Trading Volume, Inventory Risk, and the Price of Participation](https://arxiv.org/abs/2612.34895) | — |
+| 2026-12-22 | Huang et al. — [Monge maps for the Gromov-Wasserstein problem with a focus on elliptical marginals](https://arxiv.org/abs/2612.32627) | — |
+| 2026-12-22 | Chauhan et al. — [Do Large Return Movements Strengthen Global Equity Connectedness? Evidence from Developed Markets and India](https://arxiv.org/abs/2612.32135) | — |
+| 2026-12-22 | Cao — [How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors](https://arxiv.org/abs/2612.31948) | — |
+| 2026-12-22 | Chen & Xu — [Rank-dependent utility maximization under a variance constraint](https://arxiv.org/abs/2612.31908) | — |
+| 2026-12-22 | Didier et al. — [Parameter Selection for Topological Data Analysis of Financial Market Instabilities](https://arxiv.org/abs/2612.31824) | — |
+| 2026-12-22 | Gawronsky & Huang — [Beyond Sentiment: Common Risk Factors from Language-Model Representations](https://arxiv.org/abs/2612.33508) | — |
+| 2026-12-22 | Tanaka — [Boundary Layer Limits for Markovian Approximations of the Volterra Square-Root Process](https://arxiv.org/abs/2612.34446) | — |
+| 2026-12-22 | Gueye — [Smooth finite-dimensional Gaussian approximations of option prices under no-arbitrage constraints: recovering risk-neutral distributions](https://arxiv.org/abs/2612.34317) | — |
+| 2026-12-22 | Luzzi et al. — [Optimal Variance Swaps](https://arxiv.org/abs/2612.33918) | — |
 
 ## Runs
 
@@ -301,3 +313,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-19 | 2026-12-16 → 2026-12-19 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-20 | 2026-12-17 → 2026-12-20 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-21 | 2026-12-18 → 2026-12-21 | 4 (h/m/l: 1/2/1) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-22 | 2026-12-19 → 2026-12-22 | 12 (h/m/l: 0/3/9) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
