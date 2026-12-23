@@ -269,6 +269,17 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-22 | Tanaka — [Boundary Layer Limits for Markovian Approximations of the Volterra Square-Root Process](https://arxiv.org/abs/2612.34446) | — |
 | 2026-12-22 | Gueye — [Smooth finite-dimensional Gaussian approximations of option prices under no-arbitrage constraints: recovering risk-neutral distributions](https://arxiv.org/abs/2612.34317) | — |
 | 2026-12-22 | Luzzi et al. — [Optimal Variance Swaps](https://arxiv.org/abs/2612.33918) | — |
+| 2026-12-23 | Firoozye & Treleaven — [Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision](https://arxiv.org/abs/2612.36065) | — |
+| 2026-12-23 | Achitouv & Farmachidi — [Financial Contagion Dynamics: An Effective-Network Susceptible-Infected Model](https://arxiv.org/abs/2612.35397) | — |
+| 2026-12-23 | Wiedemann et al. — [Neural De-Americanisation for Implied Volatility](https://arxiv.org/abs/2612.37692) | — |
+| 2026-12-23 | Li — [Spread Comparative Statics in Finite-Horizon Portfolio Choice with Constant Relative Risk Aversion and Consumption](https://arxiv.org/abs/2612.37101) | — |
+| 2026-12-23 | Floc'h — [Taming SANOS: Calibration by Discrete Local Volatility](https://arxiv.org/abs/2612.36993) | — |
+| 2026-12-23 | Onofri et al. — [Entropy and Randomness of Financial Time Series: Models, Tests, Applications](https://arxiv.org/abs/2612.36754) | — |
+| 2026-12-23 | Bednorz & Łochowski — [Lenglart domination, Hilbert-valued BDG inequalities, and quantitative truncated variation under instant enforcement](https://arxiv.org/abs/2612.35867) | — |
+| 2026-12-23 | Fortuna & Szwabiński — [Concealed instability in an extended Ornstein-Uhlenbeck process](https://arxiv.org/abs/2612.37585) | — |
+| 2026-12-23 | Azzone et al. — [Additive Mixtures for Fast S&P 500/VIX Joint Calibration](https://arxiv.org/abs/2612.37581) | — |
+| 2026-12-23 | Tanaka — [Brownian Information and Numerical Complexity of Markovian Approximations of the Volterra Square-Root Process](https://arxiv.org/abs/2612.37253) | — |
+| 2026-12-23 | Sepp & Rakhmonov — [What is a robust stochastic volatility model? Measure changes, martingality and a common pricing method](https://arxiv.org/abs/2612.36323) | — |
 
 ## Runs
 
@@ -314,3 +325,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-20 | 2026-12-17 → 2026-12-20 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-21 | 2026-12-18 → 2026-12-21 | 4 (h/m/l: 1/2/1) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-22 | 2026-12-19 → 2026-12-22 | 12 (h/m/l: 0/3/9) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-23 | 2026-12-20 → 2026-12-23 | 11 (h/m/l: 1/5/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
