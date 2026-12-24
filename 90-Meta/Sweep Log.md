@@ -280,6 +280,10 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-23 | Azzone et al. — [Additive Mixtures for Fast S&P 500/VIX Joint Calibration](https://arxiv.org/abs/2612.37581) | — |
 | 2026-12-23 | Tanaka — [Brownian Information and Numerical Complexity of Markovian Approximations of the Volterra Square-Root Process](https://arxiv.org/abs/2612.37253) | — |
 | 2026-12-23 | Sepp & Rakhmonov — [What is a robust stochastic volatility model? Measure changes, martingality and a common pricing method](https://arxiv.org/abs/2612.36323) | — |
+| 2026-12-24 | Paolo et al. — [Loss-Versus-Rebalancing for Proprietary AMMs: A Local-Time Comparison with Constant-Function Market Makers](https://arxiv.org/abs/2612.39489) | — |
+| 2026-12-24 | Jouanne et al. — [Online portfolio selection with regret $O(d \log T)$ in memory and time per round independent of $T$](https://arxiv.org/abs/2612.38058) | — |
+| 2026-12-24 | Ma et al. — [SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911) | — |
+| 2026-12-24 | Karasan & Weber — [Distance to Drift for Financial Boundary Monitoring](https://arxiv.org/abs/2612.39067) | — |
 
 ## Runs
 
@@ -326,3 +330,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-21 | 2026-12-18 → 2026-12-21 | 4 (h/m/l: 1/2/1) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-22 | 2026-12-19 → 2026-12-22 | 12 (h/m/l: 0/3/9) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-23 | 2026-12-20 → 2026-12-23 | 11 (h/m/l: 1/5/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-24 | 2026-12-21 → 2026-12-24 | 4 (h/m/l: 1/0/3) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |

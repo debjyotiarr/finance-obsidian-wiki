@@ -1,0 +1,24 @@
+---
+type: literature
+status: inbox
+title: "Online portfolio selection with regret $O(d \\log T)$ in memory and time per round independent of $T$"
+authors: ["Vincent Jouanne", "Maria Laura Santoni", "Matthew L. Scullin"]
+year: 2026
+venue: "arXiv q-fin.ST (2612.38058)"
+url: https://arxiv.org/abs/2612.38058
+pdf_url: https://arxiv.org/pdf/2612.38058
+pdf: 00-Inbox/papers/Jouanne2026-Online-portfolio-selection-with-regret-O-261238058.pdf
+swept: 2026-12-24
+posted: 2026-12-22
+origin: daily sweep script
+relevance: low
+tags: []
+---
+
+# Online portfolio selection with regret $O(d \log T)$ in memory and time per round independent of $T$
+
+## Abstract (verbatim from arXiv)
+In online portfolio selection with $d$ assets and $T$ rounds, Cover's universal portfolio attains the regret $O(d \log T)$ against the best constantly rebalanced portfolio, for arbitrary returns, and this order is optimal. In the algorithms known to attain it for arbitrary returns, the memory and the cost of a round grow with the number of rounds. We describe an algorithm whose regret is at most $(200 d + 9(d-1)) \log T$ plus a term that does not depend on $T$, for every sequence of returns and every $T \geq 2$, which does not need to know $T$, and whose memory and number of arithmetic operations per round are bounded by polynomials in $d$, whatever $T$. The algorithm replaces the loss of each past round by a convex function that is quadratic below a threshold and logarithmic above it, merges the rounds of small leverage into a matrix, keeps a bounded number of the other rounds individually, discounts the merged part by soft restarts, and moves by twelve steps of a scaled gradient iteration instead of solving a minimization problem. The main theorem has been checked with the proof assistant Lean 4, the memory and the operations being counted on a machine with real registers that runs one program and never divides by zero: at most $10^{20} (d-1)^{14}$ instructions and comparisons in a round, at most $2.5 \cdot 10^{14} (d-1)^{10}$ on average, and at most $7 \cdot 10^{6} (d-1)^{5}$ registers. These constants are very large; the statement is about orders of growth. Two variants keep this regret bound, checked in Lean with their numbers of rounds kept: one keeps at most $57\,000\,(d-1)^2$ rounds, the other a round only if an asset beat the portfolio played by more than $25\,\%$ in it. The first takes $O(d^5)$ operations per round. A simpler algorithm, with $d^2 + 2d$ numbers in memory and $O(d^3)$ operations per round, has regret $O(d^2 \log T)$. The Lean development accompanies the paper.
+
+## Why staged
+Auto-staged by the daily sweep (keyword filter, unreviewed). Possible related notes: no obvious match.
