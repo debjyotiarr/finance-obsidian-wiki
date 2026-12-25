@@ -284,6 +284,13 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-24 | Jouanne et al. — [Online portfolio selection with regret $O(d \log T)$ in memory and time per round independent of $T$](https://arxiv.org/abs/2612.38058) | — |
 | 2026-12-24 | Ma et al. — [SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911) | — |
 | 2026-12-24 | Karasan & Weber — [Distance to Drift for Financial Boundary Monitoring](https://arxiv.org/abs/2612.39067) | — |
+| 2026-12-25 | Gillen et al. — [Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets](https://arxiv.org/abs/2612.39882) | — |
+| 2026-12-25 | Beney & Filipovic — [Kernel conditional factor models](https://arxiv.org/abs/2612.39817) | — |
+| 2026-12-25 | Kailasam et al. — [Collective Dynamics and Transitions of Market States in Eigen-Entropy Space](https://arxiv.org/abs/2612.41379) | — |
+| 2026-12-25 | Lakhani & Lakhani — [Similar Returns, Similar Holdings? A Partial Membership Approach to Comparing Mutual Funds](https://arxiv.org/abs/2612.41277) | — |
+| 2026-12-25 | Anchuri — [How Fair Can Auto-Deleveraging Be Without Increasing Risk?](https://arxiv.org/abs/2612.40535) | — |
+| 2026-12-25 | Sonntag — [The Price of Being Right: A Quantitative Theory of the Limits of Market Efficiency](https://arxiv.org/abs/2612.40434) | — |
+| 2026-12-25 | He & Rachev — [Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction](https://arxiv.org/abs/2612.40368) | — |
 
 ## Runs
 
@@ -331,3 +338,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-22 | 2026-12-19 → 2026-12-22 | 12 (h/m/l: 0/3/9) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-23 | 2026-12-20 → 2026-12-23 | 11 (h/m/l: 1/5/5) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-24 | 2026-12-21 → 2026-12-24 | 4 (h/m/l: 1/0/3) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-25 | 2026-12-22 → 2026-12-25 | 7 (h/m/l: 0/0/7) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
