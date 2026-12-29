@@ -291,6 +291,17 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-25 | Anchuri — [How Fair Can Auto-Deleveraging Be Without Increasing Risk?](https://arxiv.org/abs/2612.40535) | — |
 | 2026-12-25 | Sonntag — [The Price of Being Right: A Quantitative Theory of the Limits of Market Efficiency](https://arxiv.org/abs/2612.40434) | — |
 | 2026-12-25 | He & Rachev — [Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction](https://arxiv.org/abs/2612.40368) | — |
+| 2026-12-29 | Zhang et al. — [When Backtests Lie: Execution Assumptions in Learned Market Making](https://arxiv.org/abs/2612.42444) | — |
+| 2026-12-29 | Sisodiya — [How Much Does the Fill Model Matter? Fill Realism, Volume Matching and Placebo Tests in Market-Making Simulations on Binance Perpetuals](https://arxiv.org/abs/2612.43433) | — |
+| 2026-12-29 | Sepp — [A Sign-Guided Lasso for Multi-Response Regression with Correlated Predictors](https://arxiv.org/abs/2612.42943) | — |
+| 2026-12-29 | Dominguez — [When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels](https://arxiv.org/abs/2612.42836) | — |
+| 2026-12-29 | Pardhi & Deo — [Minimising Portfolio Tail Risk via Extreme-Value Distributionally Robust Optimisation](https://arxiv.org/abs/2612.42477) | — |
+| 2026-12-29 | Acciaio et al. — [Model-free fundamental theorems with European and American options](https://arxiv.org/abs/2612.43699) | — |
+| 2026-12-29 | Molnár — [What Backtests Cannot See](https://arxiv.org/abs/2612.43535) | — |
+| 2026-12-29 | Tiwari — [Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making](https://arxiv.org/abs/2612.43316) | — |
+| 2026-12-29 | Molchanov & Schmutz — [Hüsler--Reiss meet Black--Scholes](https://arxiv.org/abs/2612.44673) | — |
+| 2026-12-29 | Bu & Cai — [Moment Characterizations and Nonparametric Testing for Stochastic Orders](https://arxiv.org/abs/2612.44373) | — |
+| 2026-12-29 | Chen & Miao — [Conditional mean risk sharing for independent risks with infinite mean](https://arxiv.org/abs/2612.44187) | — |
 
 ## Runs
 
@@ -342,3 +353,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-26 | 2026-12-23 → 2026-12-26 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-27 | 2026-12-24 → 2026-12-27 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-28 | 2026-12-25 → 2026-12-28 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-29 | 2026-12-26 → 2026-12-29 | 11 (h/m/l: 2/0/9) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
