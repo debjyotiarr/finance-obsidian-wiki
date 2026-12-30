@@ -1,0 +1,24 @@
+---
+type: literature
+status: inbox
+title: "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting"
+authors: ["Anubhav Pandey"]
+year: 2026
+venue: "arXiv q-fin.TR (2612.47039)"
+url: https://arxiv.org/abs/2612.47039
+pdf_url: https://arxiv.org/pdf/2612.47039
+pdf: 00-Inbox/papers/Pandey2026-TickSSM-4-Bounded-Drive-Oscillatory-State-261247039.pdf
+swept: 2026-12-30
+posted: 2026-12-29
+origin: daily sweep script
+relevance: high
+tags: [execution, microstructure, orderbook]
+---
+
+# TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting
+
+## Abstract (verbatim from arXiv)
+Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spread-crossing execution realism. We introduce TickSSM 4, a compact L2+trade model family (Nano 178.6K, Micro 389.0K, and Base 1.43M requiring 11.4 to 72.0 KB of O(1) FP32 state), built around four components: a scale-invariant 10-level L2 + book-delta (ΔB_t) spatial encoder; a Bounded-Drive Oscillatory ZOH block pairing real exponential and 2x2 damped rotary complex modes under a convex tanh drive that provably guarantees |s_t^{(r)}| <= 1 and ||z_t^{(c)}||_2 <= \sqrt{2} (cutting unseen-asset peak state norm 10.1x from 9.63 to 0.96); a residual hybrid GRU with exact Log-HAR anchoring; and an execution-aware multi-horizon head accelerated by fused FP32 Triton kernels (21x to 52x faster than PyTorch loops, 0.00 carry error). On 3.53M Near-OOT events (Jun 2025, unseen DOGE/XRP), all three tiers beat HAR-L2, 74-feature LightGBM-L2 (+670.8 bps), Ridge-L2, frozen 3.54M TickSSM 3 (-554.7 bps), and matched DeepLOB-GRU (+782.0 bps) on 60s net-of-spread PnL, reaching +1,015.0 bps (Base) and +992.1 bps (Nano INT8). Under 4 to 6 month Far-OOT stress (8.37M events, unseen SUI/AVAX), every baseline turns negative (-398 to -813 bps) while TickSSM 4 Base INT8 stays profitable (+344.4 bps, QLIKE 0.210). On 21-month OOT 60-day SUIUSDT, Base achieves +0.816 pooled VolIC and 0.346 QLIKE (3.42x lower than TickSSM 3).
+
+## Why staged
+Auto-staged by the daily sweep (keyword filter, unreviewed). Possible related notes: [[Limit Order Book Shape as Signal]], [[Optimal Execution (Almgren-Chriss)]], [[Microstructure Noise and Price Discovery]].

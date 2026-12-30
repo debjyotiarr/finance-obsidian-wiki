@@ -302,6 +302,14 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-29 | Molchanov & Schmutz — [Hüsler--Reiss meet Black--Scholes](https://arxiv.org/abs/2612.44673) | — |
 | 2026-12-29 | Bu & Cai — [Moment Characterizations and Nonparametric Testing for Stochastic Orders](https://arxiv.org/abs/2612.44373) | — |
 | 2026-12-29 | Chen & Miao — [Conditional mean risk sharing for independent risks with infinite mean](https://arxiv.org/abs/2612.44187) | — |
+| 2026-12-30 | Pandey — [TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting](https://arxiv.org/abs/2612.47039) | — |
+| 2026-12-30 | Klages-Mundt & Yang — [PropAMMs: Liquidity Innovation and the Reincarnation of the Sandwich Attack](https://arxiv.org/abs/2612.46032) | — |
+| 2026-12-30 | Arandjelović — [Émery generative adversarial networks](https://arxiv.org/abs/2612.44938) | — |
+| 2026-12-30 | Kratsios et al. — [Stochastic control without dynamic programming: direct optimization over combinations of path features](https://arxiv.org/abs/2612.47177) | — |
+| 2026-12-30 | Dominguez & Alonso — [Apparent predictability and hidden dynamics of imperfectly observed valuation gaps](https://arxiv.org/abs/2612.46849) | — |
+| 2026-12-30 | Erhardt — [CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval](https://arxiv.org/abs/2612.46667) | — |
+| 2026-12-30 | Vaghela & Tiwari — [Multibranch Multifractal Spectra in Heterogeneous Time Series: A Cumulant-Based Analysis](https://arxiv.org/abs/2612.46322) | — |
+| 2026-12-30 | Zhao & Chen — [Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents](https://arxiv.org/abs/2612.45911) | — |
 
 ## Runs
 
@@ -354,3 +362,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-27 | 2026-12-24 → 2026-12-27 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-28 | 2026-12-25 → 2026-12-28 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-29 | 2026-12-26 → 2026-12-29 | 11 (h/m/l: 2/0/9) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-30 | 2026-12-27 → 2026-12-30 | 8 (h/m/l: 2/0/6) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
