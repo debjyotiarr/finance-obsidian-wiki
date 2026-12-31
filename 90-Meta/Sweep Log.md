@@ -310,6 +310,12 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-30 | Erhardt — [CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval](https://arxiv.org/abs/2612.46667) | — |
 | 2026-12-30 | Vaghela & Tiwari — [Multibranch Multifractal Spectra in Heterogeneous Time Series: A Cumulant-Based Analysis](https://arxiv.org/abs/2612.46322) | — |
 | 2026-12-30 | Zhao & Chen — [Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents](https://arxiv.org/abs/2612.45911) | — |
+| 2026-12-31 | Arora et al. — [What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation](https://arxiv.org/abs/2612.47398) | — |
+| 2026-12-31 | Doersek — [A Hilbert space perspective on the virtue of complexity in return prediction](https://arxiv.org/abs/2612.47386) | — |
+| 2026-12-31 | Polimenis — [Tail Weight Beyond Volatility:The Lepto Ratio of U.S. Daily Stock Returns, 1926-2026](https://arxiv.org/abs/2612.48842) | — |
+| 2026-12-31 | Sudjianto & Zhang — [Gaussian Process Covariances for the Prediction Error of Boosted Trees](https://arxiv.org/abs/2612.48777) | — |
+| 2026-12-31 | Regragui et al. — [Swing options under waiting constraints](https://arxiv.org/abs/2612.48194) | — |
+| 2026-12-31 | Filipovic et al. — [Interest-rate sensitivities of extrapolated discount curves](https://arxiv.org/abs/2612.47514) | — |
 
 ## Runs
 
@@ -363,3 +369,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-28 | 2026-12-25 → 2026-12-28 | 0 (h/m/l: 0/0/0) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-29 | 2026-12-26 → 2026-12-29 | 11 (h/m/l: 2/0/9) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-30 | 2026-12-27 → 2026-12-30 | 8 (h/m/l: 2/0/6) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2026-12-31 | 2026-12-28 → 2026-12-31 | 6 (h/m/l: 0/0/6) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
