@@ -316,6 +316,16 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-31 | Sudjianto & Zhang — [Gaussian Process Covariances for the Prediction Error of Boosted Trees](https://arxiv.org/abs/2612.48777) | — |
 | 2026-12-31 | Regragui et al. — [Swing options under waiting constraints](https://arxiv.org/abs/2612.48194) | — |
 | 2026-12-31 | Filipovic et al. — [Interest-rate sensitivities of extrapolated discount curves](https://arxiv.org/abs/2612.47514) | — |
+| 2027-01-01 | Campbell et al. — [Optimal Execution Games with Power-Law Transient Impact](https://arxiv.org/abs/2612.50826) | — |
+| 2027-01-01 | Bayraktar et al. — [A coupled Brenier--Strassen Theorem for martingale transport with price impact](https://arxiv.org/abs/2612.50578) | — |
+| 2027-01-01 | Novotny — [Asymmetric Zumbach Feedback in Quadratic Hawkes Processes: Stationarity and Crash Barriers](https://arxiv.org/abs/2612.49985) | — |
+| 2027-01-01 | Wang — [Certifying Backup Quality in Solver Auctions: Optimal Nested Calibration Paths](https://arxiv.org/abs/2612.50316) | — |
+| 2027-01-01 | Shevchenko & Yanovich — [Priority Fees and Hedge Design in Cross-Venue Arbitrage between Centralized and Decentralized Exchanges](https://arxiv.org/abs/2612.50312) | — |
+| 2027-01-01 | Deng et al. — [Continuous-time informed trading with a back-runner: transaction costs restore Nash](https://arxiv.org/abs/2612.50130) | — |
+| 2027-01-01 | Lee & Park — [Volatility Drag in Short-Maturity Options on Leveraged Exchange-Traded Funds](https://arxiv.org/abs/2612.49610) | — |
+| 2027-01-01 | Verma & Barkam — [The Cost of Waiting When Mean Reversion Fails to Pay What Investors Capture after Execution and Costs](https://arxiv.org/abs/2612.49486) | — |
+| 2027-01-01 | Bourgey et al. — [Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model](https://arxiv.org/abs/2612.51177) | — |
+| 2027-01-01 | Birungi & Hyndman — [Optimal Retirement and Annuitization via Stochastic Vitality](https://arxiv.org/abs/2612.49526) | — |
 
 ## Runs
 
@@ -370,3 +380,4 @@ The master list of papers and ideas: every paper any sweep or import has staged,
 | 2026-12-29 | 2026-12-26 → 2026-12-29 | 11 (h/m/l: 2/0/9) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-30 | 2026-12-27 → 2026-12-30 | 8 (h/m/l: 2/0/6) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
 | 2026-12-31 | 2026-12-28 → 2026-12-31 | 6 (h/m/l: 0/0/6) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
+| 2027-01-01 | 2026-12-29 → 2027-01-01 | 10 (h/m/l: 3/4/3) | arXiv: direct (API) | Script sweep, 300 listed. Ideas not yet written. |
